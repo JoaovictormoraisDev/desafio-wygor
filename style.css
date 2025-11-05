@@ -1,0 +1,43 @@
+/* Estilo geral da página */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f1f1;
+  margin: 0;
+  padding: 0;
+}
+
+/* Caixa central da página */
+.container {
+  max-width: 600px;
+  margin: 80px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+  text-align: center;
+}
+
+/* Botões */
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 5px;
+}
+
+/* Quando o mouse passa em cima do botão */
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Caixa onde aparece a resposta */
+#resultado {
+  margin-top: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
